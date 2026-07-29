@@ -1,4 +1,4 @@
-# Nole Wallet - Enterprise FinTech Application
+# NoleBirr Wallet - Enterprise FinTech Application
 
 A full-stack mobile wallet application built with React Native (Expo) and Node.js/Express backend with MongoDB.
 
